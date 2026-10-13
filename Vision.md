@@ -29,12 +29,13 @@ contradicts none of them and only refines them.
 | Judged by outcome | an eval case passes on the state a response leaves, never on the commands it chose |
 | One skill at a time | a skill is written, reviewed, measured and merged before the next one starts |
 | Holds in any setup | no skill relies on this repository's layout, hooks or branch protection |
-| A plugin, not an installer | skills, agents, commands and hooks ship as a Claude Code plugin |
+| Any agent | every skill follows the open Agent Skills format and carries its rules in its own text, so Claude Code, Codex, Cursor and other agents reading that format apply it alike |
+| A plugin, not an installer | for Claude Code the catalog ships as a plugin; its hooks only check what the skills state, and neither a hook, an agent nor a command carries a rule of its own |
 
 ## Out of scope
 
 - Keeping the names, wording or structure of the old skills: they are raw material.
 - Tests that compare one text with another: a test holds a relation between two artifacts
   or the behaviour of code.
-- Personal settings - permissions, status line, notifications: a plugin cannot set them,
-  and they belong to the user.
+- An agent's personal settings - permissions, status line, notifications: they belong to the
+  user, and a Claude Code plugin cannot set them.
