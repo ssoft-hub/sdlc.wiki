@@ -6,7 +6,7 @@
 |---|---|---|
 | `main` | released versions; the default branch, so `claude plugin marketplace add ssoft-hub/sdlc` installs from it | a pull request from `dev` at a release, tagged with the version |
 | `dev` | integration: everything done and not yet released | a pull request from a feature branch, after review and CI |
-| feature | one issue, named `<user>/<type>/GH-<n>/<subject>` | branched from `dev` |
+| feature | one issue, named `<user>/<type>/SDLC-<n>/<subject>` | branched from `dev` |
 
 No commit lands on `main` or `dev` directly. Because `dev` is not the default branch, a
 `Closes #n` in a pull request into `dev` does not close the issue: the issue is closed by
