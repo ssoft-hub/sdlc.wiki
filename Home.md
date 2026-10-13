@@ -1,6 +1,6 @@
-# sdlc
+# SDLC
 
-`sdlc` is a catalog of skills that carries an AI agent - Claude Code, Codex, Cursor and
+SDLC is a catalog of skills that carries an AI agent - Claude Code, Codex, Cursor and
 others - through software development the way the industry standards describe it. Every
 skill follows the open [Agent Skills](https://agentskills.io) format; for Claude Code the
 catalog ships as a plugin. The catalog follows
