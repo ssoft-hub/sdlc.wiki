@@ -14,6 +14,7 @@ processes, from the general to the specific.
 | [Process skill form](Process-skill-form) | how a skill describing a process is written, after ISO/IEC 33004 |
 | [Branching and workflow](Branching-and-workflow) | the `main` - `dev` - feature branches, and the cycle each skill goes through |
 | [Standards and sources](Standards-and-sources) | the standards the skills rest on, and where their texts come from |
+| [Judge calibration](Judge-calibration) | which model judges the eval graders, and the check that chose it |
 
 The catalog replaces the configuration kept in
 [ssoft-hub/ai](https://github.com/ssoft-hub/ai), which stays in use until stage 1 of the
